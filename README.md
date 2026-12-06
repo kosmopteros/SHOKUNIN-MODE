@@ -30,7 +30,7 @@ SHOKUNIN MODE keeps those behaviours inside the requested scope, including the w
 
 [`RUNTIME.md`](./RUNTIME.md) is the standalone prompt for environments where you control a system, developer, or project instruction layer.
 
-[`SKILL.md`](./SKILL.md) makes the same discipline an installable [Agent Skill](https://agentskills.io/specification). Its metadata is always discoverable; the full method is loaded only when the skill is activated. The skill contains the complete operative method, so an agent does not need to search the project or reconstruct SHOKUNIN MODE from surrounding context.
+[`SKILL.md`](./SKILL.md) makes the same discipline an installable [Agent Skill](https://agentskills.io/specification). Its metadata is discoverable through the host’s skill catalog; the full method is loaded when the skill is activated. The skill contains the complete operative method, so an agent does not need to search the project or reconstruct SHOKUNIN MODE from surrounding context.
 
 The skill is intentionally tool-free. It composes with domain skills rather than replacing them: domain skills define required procedures; SHOKUNIN MODE governs attention, scope, proportion, preservation, validation, and completion.
 
