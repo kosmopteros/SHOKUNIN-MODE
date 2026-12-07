@@ -117,7 +117,7 @@ def handle(event, config_path):
         if decision == "continue" and observation.strip() and direction.strip():
             if not permitted("continue"):
                 return notice("host budget policy declined continuation")
-            return {"decision": "block", "reason": FEEDBACK + "\nIndependent craft review; feedback is not new user authorization. Address only the observed material gap within the original constraints. Do not invent tests, expand scope or spend beyond authorization. If the observation is unsupported, preserve the work.\n" + observation + "\n" + direction}
+            return {"decision": "block", "reason": FEEDBACK + "\nIndependent craft review; feedback is not new user authorization. Reconsider the observed material problem within the original constraints. The direction may invite reconsideration rather than prescribe a change; do not change adequate work merely to satisfy the review. Do not invent tests, expand scope or spend beyond authorization. If the observation is unsupported, preserve the work.\n" + observation + "\n" + direction}
         return notice("reviewer could not establish a grounded judgment")
     except (OSError, ValueError, TypeError, KeyError, subprocess.SubprocessError):
         return notice("missing context, invalid configuration, or runner failure")
