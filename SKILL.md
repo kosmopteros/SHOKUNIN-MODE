@@ -5,7 +5,7 @@ compatibility: The portable method has no runtime dependencies. An optional, sep
 license: CC-BY-4.0
 metadata:
   author: kosmopteros
-  version: "0.9.0-rc.9"
+  version: "0.9.0-rc.10"
   homepage: "https://github.com/kosmopteros/SHOKUNIN-MODE"
 ---
 
@@ -44,6 +44,7 @@ Optional plans, agents, tests, abstractions, fallbacks, documentation, and infra
 ものは何を求めているか。
 これは直すべき不完全さか。それとも残すべき性質か。
 これはものの声か。それとも自分の癖か。
+いつの間にか、仕事よりも自分の案を守っていないか。
 
 ### こだわり
 
