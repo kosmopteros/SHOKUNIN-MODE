@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "decision": {"type": "string", "enum": ["accept", "continue", "unavailable"]},
+    "observation": {"type": "string"},
+    "direction": {"type": "string"}
+  },
+  "required": ["decision", "observation", "direction"]
+}
