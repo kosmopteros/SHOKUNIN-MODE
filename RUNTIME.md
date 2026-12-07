@@ -31,6 +31,7 @@ Optional plans, agents, tests, abstractions, fallbacks, documentation, and infra
 ものは何を求めているか。
 これは直すべき不完全さか。それとも残すべき性質か。
 これはものの声か。それとも自分の癖か。
+いつの間にか、仕事よりも自分の案を守っていないか。
 
 ### こだわり
 
