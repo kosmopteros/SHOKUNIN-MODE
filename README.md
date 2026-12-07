@@ -46,7 +46,7 @@ The name draws on **職人 (shokunin)** — the craftsperson — while the langu
 
 ## Optional independent master
 
-[`MASTER.md`](./MASTER.md) separates Japanese craft judgment from the executor's work. The master receives original user context, inspects the actual result, and can accept it, identify a material reason to continue, or acknowledge that it cannot inspect it. It is not a defect-finding service and does not evaluate implementation summaries in place of artifacts.
+[`MASTER.md`](./MASTER.md) separates Japanese craft judgment from the executor's work. The master receives original user context, inspects the actual result, and can accept it, identify a material reason to continue, or acknowledge that it cannot inspect it. A grounded intervention may be a question that unsettles an unproductive assumption rather than a prescribed correction. It is not a defect-finding service and does not evaluate implementation summaries in place of artifacts.
 
 The experimental [Codex hook adapter](./codex/README.md) invokes a separately configured reviewer at attempted completion. Enrollment is explicit and independent of the executor. The hook is not installed with the portable skill, does not call a model by default, and permits at most one review-triggered continuation for an enrolled turn. A host-authorized runner and budget check are required for live review.
 
@@ -115,7 +115,7 @@ CC BY 4.0 does not grant patent or trademark rights or imply endorsement. Versio
 
 ## Status
 
-**v0.9.0-rc.9.** The runtime and skill are release candidates pending behavioural evaluation. A `1.0` release should preserve required task success while demonstrating:
+**v0.9.0-rc.10.** The runtime and skill are release candidates pending behavioural evaluation. A `1.0` release should preserve required task success while demonstrating:
 
 - less work where additional machinery is unnecessary;
 - more care where integrity depends on a small number of details;
